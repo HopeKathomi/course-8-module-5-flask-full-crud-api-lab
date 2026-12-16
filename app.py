@@ -65,7 +65,7 @@ def delete_event(event_id):
 
             events.remove(event)
 
-            return jsonify({"message": "Event deleted successfully"}), 200
+            return jsonify({"message": "Event deleted successfully"}), 204
 
     return jsonify({"error": "Event not found"}), 404
 
