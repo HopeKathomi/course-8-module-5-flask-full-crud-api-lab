@@ -10,7 +10,10 @@ class Event:
         self.title = title
 
     def to_dict(self):
-        return {"title": self.title}
+        return {
+        "id": self.id,
+        "title": self.title
+    }
 
 
 # In-memory database
